@@ -102,7 +102,7 @@ Runtime was measured using:
 
 ---
 
-## 📚 Learning Outcomes
+## Learning Outcomes
 
 Through this project, I strengthened my understanding of:
 
